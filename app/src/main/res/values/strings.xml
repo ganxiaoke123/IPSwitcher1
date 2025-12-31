@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">IP自动切换器</string>
+    <string name="add_ip">添加IP</string>
+    <string name="switch_ip">切换IP</string>
+    <string name="auto_switch">自动切换</string>
+    <string name="stop_switch">停止切换</string>
+    <string name="current_ip">当前IP:</string>
+    <string name="ip_list">IP列表</string>
+    <string name="interval">切换间隔(秒):</string>
+    <string name="save">保存</string>
+    <string name="delete">删除</string>
+    <string name="clear_all">清空全部</string>
+    <string name="ip_address">IP地址</string>
+    <string name="proxy_port">代理端口</string>
+    <string name="username">用户名(可选)</string>
+    <string name="password">密码(可选)</string>
+    <string name="proxy_type">代理类型</string>
+    <string name="http">HTTP</string>
+    <string name="https">HTTPS</string>
+    <string name="socks5">SOCKS5</string>
+    <string name="please_enter_ip">请输入IP地址</string>
+    <string name="please_enter_port">请输入端口号</string>
+    <string name="add_success">添加成功</string>
+    <string name="delete_success">删除成功</string>
+    <string name="switching">正在切换IP...</string>
+    <string name="switching_service_running">IP切换服务正在运行</string>
+    <string name="ip_not_available">IP不可用</string>
+    <string name="batch_import">批量导入</string>
+    <string name="import_format">格式: IP:端口 (每行一个)</string>
+    <string name="import_success">导入成功</string>
+    <string name="total_ips">共 %d 个IP</string>
+    <string name="next_ip">下一个IP</string>
+    <string name="switch_count">已切换: %d 次</string>
+    <string name="enabled">启用</string>
+    <string name="disabled">禁用</string>
+</resources>
